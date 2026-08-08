@@ -1,13 +1,11 @@
 # Hi, I'm Alimatou Traoré 👋
 
 ### 🤖 AI Engineer | Machine Learning & Generative AI Specialist
-🎓 **Master Data & IA @ HETIC** | 📍 Paris, France  
-💼 **À la recherche d'une Alternance / CDD (AI Engineer / Machine Learning Engineer)**
 
 ---
 
 ### 🎯 À propos
-Bienvenue sur mon GitHub ! Passionnée par le développement de systèmes intelligents et la création de valeur par les données, je combine de solides bases en **Machine Learning classique** (modélisation prédictive, feature engineering, évaluation) et des compétences récentes en **Generative AI** (RAG, architectures vectorielles et agents LLM).
+Bienvenue sur mon GitHub ! Passionnée par le développement de systèmes intelligents et la création de valeur par les données, je combine de solides bases en **Machine Learning classique** (modélisation prédictive, feature engineering, évaluation) et des compétences  en **Generative AI** (RAG, architectures vectorielles et agents LLM).
 
 - 💡 **Spécialités :** Machine Learning (Classification, Régression), RAG Systems, Data Engineering Pipelines (Medallion Architecture), NLP.
 - 🎓 **Formation :** Master Data & IA chez **HETIC**.
